@@ -2576,7 +2576,7 @@ struct COUNTRY_PWR_MODE_6G_SUPPORT_TABLE g_rCountryPwrMode6GSupport[] = {
 
 
 /* add for O7*/
-#if IS_ENABLED(CONFIG_BUILD_TARGET_TANZANITE)
+#if !IS_ENABLED(CONFIG_BUILD_TARGET_OBSIDIAN)
 /* SPDX-License-Identifier: BSD-2-Clause */
 /*
  * Copyright (c) 2021 MediaTek Inc.

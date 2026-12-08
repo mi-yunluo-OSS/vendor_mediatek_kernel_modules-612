@@ -1117,7 +1117,7 @@ struct COUNTRY_POWER_LIMIT_TABLE_CONFIGURATION
 
 
 /* add for O7*/
-#if IS_ENABLED(CONFIG_BUILD_TARGET_TANZANITE)
+#if !IS_ENABLED(CONFIG_BUILD_TARGET_OBSIDIAN)
 /* SPDX-License-Identifier: BSD-2-Clause */
 /*
  * Copyright (c) 2021 MediaTek Inc.

@@ -12269,7 +12269,7 @@ static uint32_t kalPerMonUpdate(struct ADAPTER *prAdapter)
 #if CFG_SUPPORT_TX_FREE_SKB_WORK
 	pos += composeTxFreeSkbQ(prAdapter, pos, end);
 #endif /* CFG_SUPPORT_TX_FREE_SKB_WORK */
-	DBGLOG(SW4, INFO, "%s\n", buf);
+	DBGLOG(SW4, TRACE, "%s\n", buf);
 
 	/**
 	 * Sentence 2.
@@ -12428,7 +12428,7 @@ static uint32_t kalPerMonUpdate(struct ADAPTER *prAdapter)
 		RX_GET_CNT(&prAdapter->rRxCtrl, RX_ICS_DROP_COUNT),
 		RX_GET_CNT(&prAdapter->rRxCtrl, RX_FW_DROP_SSN_COUNT),
 		RX_GET_CNT(&prAdapter->rRxCtrl, RX_NULL_PACKET_COUNT));
-	DBGLOG(SW4, INFO, "%s", buf);
+	DBGLOG(SW4, TRACE, "%s", buf);
 
 	kalTraceEvent("Tput: %llu.%03llumbps",
 		(unsigned long long) (perf->ulThroughput >> 20),
